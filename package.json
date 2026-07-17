@@ -4,13 +4,9 @@
   "description": "",
   "private": true,
   "scripts": {
-    "build": "pnpm -r run build",
-    "lint": "oxlint",
-    "lint:packages": "oxlint packages/package-a packages/package-b"
+    "typecheck": "tsc",
+    "lint": "oxlint"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "devEngines": {
     "packageManager": {
       "name": "pnpm",

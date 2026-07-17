@@ -214,17 +214,9 @@ importers:
         specifier: ^5.7.3
         version: 5.9.3
 
-  packages/package-a:
-    devDependencies:
-      typescript:
-        specifier: ^5.7.3
-        version: 5.9.3
+  packages/package-a: {}
 
-  packages/package-b:
-    devDependencies:
-      typescript:
-        specifier: ^5.7.3
-        version: 5.9.3
+  packages/package-b: {}
 
 packages:
 
